@@ -34,5 +34,5 @@ sh build.sh core-tests && build/core-tests
 
 ## Placement
 
-The button sits left of the notch and leaves a gap on its right for a second menu bar button of mine, which is not part
-of this repo. Change the `context…` constants in `main.swift` to move it.
+The button sits left of the notch and leaves a gap on its right for my
+[context-overlay](https://github.com/freshlasagna/context-overlay) button. Change the `context…` constants in `main.swift` to move it.
